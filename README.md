@@ -1,18 +1,118 @@
-# 💫 About Me:
-# Hi there 👋, I'm Akshay Sachan<br><br>### 🚀 Aspiring Data Scientist | AI & Machine Learning Enthusiast | B.Tech CSE (Data Science)<br><br>I'm a Computer Science and Engineering (Data Science) student passionate about solving real-world problems using Artificial Intelligence, Machine Learning, and Data Analytics. I enjoy building practical applications, learning new technologies, and contributing to projects that create meaningful impact.<br><br>---<br><br>## 👨‍💻 About Me<br><br>- 🎓 B.Tech in Computer Science & Engineering (Data Science)<br>- 🌱 Currently learning Machine Learning, Deep Learning, Flask, and MLOps<br>- 💡 Interested in AI, Data Science, Computer Vision, NLP, and Cloud Computing<br>- 🏆 Passionate about Hackathons, Open Source, and Research<br>- 📊 Love working with data to extract meaningful insights<br>- 🚀 Goal: Become a Data Scientist and AI Engineer<br><br>---<br><br>## 🛠️ Tech Stack<br><br>### Programming Languages<br>- Python<br>- SQL<br>- C<br>- Java<br>- JavaScript<br><br>### Data Science & Machine Learning<br>- NumPy<br>- Pandas<br>- Matplotlib<br>- Scikit-learn<br>- Statsmodels<br>- TensorFlow (Learning)<br>- PyTorch (Learning)<br><br>### Web Development<br>- Flask<br>- HTML<br>- CSS<br>- Bootstrap<br>- JavaScript<br><br>### Databases<br>- MySQL<br>- SQLite<br><br>### Tools & Platforms<br>- Git<br>- GitHub<br>- VS Code<br>- Jupyter Notebook<br>- Google Colab<br>- Kaggle<br>
+<div align="center">
 
+# 👋 Hi, I'm Akshay Sachan
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/_predator_0769) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_akshay_sachan_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/akshay-sachan-7b46a725b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akshaysachan2020@gmail.com) 
+### 💻 Data Science & AI/ML Student | Python Developer | AI Enthusiast
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=for-the-badge&logo=jinja&logoColor=black) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Akshay-2005-green&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Akshay-2005-green&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Akshay-2005-green&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=25&pause=1000&color=00C4FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Data+Science+%7C+Machine+Learning;Python+Developer;Building+Real+World+Projects" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:00C9FF,100:3A0CA3&text=Akshay%20Sachan&fontColor=ffffff&fontSize=50&animation=fadeIn"/>
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Akshay-2005-green&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 🚀 About Me
+
+- 🎓 B.Tech Computer Science (Data Science)
+- 🤖 AI & Machine Learning Enthusiast
+- 🐍 Python Developer
+- 🌱 Learning Flask, ML, Deep Learning
+- 🏥 Building AI Hospital Management System
+- 📊 Interested in Data Analytics & Research
+
+---
+
+# 💻 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,c,java,flask,html,css,bootstrap,mysql,git,github,vscode"/>
+
+</p>
+
+---
+
+# 📈 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 📊 Most Used Languages
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&margin-w=10"/>
+
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true"/>
+
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+⭐ AI Hospital Flow Management System
+
+⭐ AI Bug Fixer
+
+⭐ Crop Disease Detection
+
+⭐ Machine Learning Projects
+
+⭐ Data Science Portfolio
+
+---
+
+# 🌐 Connect with Me
+
+<p align="center">
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:3A0CA3,100:00C9FF"/>
+
+</div>
