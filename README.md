@@ -1,35 +1,154 @@
 <div align="center">
 
-# 👋 Hi, I'm Akshay Sachan
+<img src="images/banner.png" width="100%" />
 
-### 💻 Data Science & AI/ML Student | Python Developer | AI Enthusiast
+# 🍄 Hey There! I'm Akshay Sachan 👋
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=25&pause=1000&color=00C4FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Data+Science+%7C+Machine+Learning;Python+Developer;Building+Real+World+Projects" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&center=true&vCenter=true&width=900&lines=Welcome+to+My+GitHub!;Computer+Science+Student;Python+Developer;Django+%7C+Flask+Developer;AI+%26+Data+Science+Learner;Always+Building+Something+Cool"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:00C9FF,100:3A0CA3&text=Akshay%20Sachan&fontColor=ffffff&fontSize=50&animation=fadeIn"/>
+<p>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=blue"/>
+
+<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge"/>
+
+<img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?style=for-the-badge"/>
+
+</p>
 
 </div>
 
 ---
 
-# 🚀 About Me
+# 🎮 Player Profile
 
-- 🎓 B.Tech Computer Science (Data Science)
-- 🤖 AI & Machine Learning Enthusiast
-- 🐍 Python Developer
-- 🌱 Learning Flask, ML, Deep Learning
-- 🏥 Building AI Hospital Management System
-- 📊 Interested in Data Analytics & Research
+```yaml
+Name: Akshay Sachan
+
+Role: Computer Science Student
+
+Location: India
+
+Current Level: B.Tech
+
+XP:
+    ████████████░░░░ 75%
+
+Current Mission:
+    Become an Data Scientist & Web Developer
+
+Favorite Language:
+    Python 🐍
+
+Power:
+    Never Stop Learning 🚀
+```
 
 ---
 
-# 💻 Tech Stack
+# 🍄 About Me
+
+```text
+🎓 Computer Science Student
+
+💻 Love building Full Stack Applications
+
+🤖 Learning Artificial Intelligence
+
+📊 Exploring Data Science
+
+☁️ Learning Cloud Deployment
+
+🚀 Open Source Enthusiast
+```
+
+---
+
+# ⚡ Tech Stack
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,java,flask,html,css,bootstrap,mysql,git,github,vscode"/>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,javascript,html,css"/>
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=django,flask,nodejs,react"/>
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode"/>
 
 </p>
+
+---
+
+# 🏆 Current Quests
+
+| Quest | Status |
+|--------|--------|
+| 🏥 Smart Queue Management | ✅ |
+| 🚔 Crime Intelligence Dashboard | ✅ |
+| 🤖 AI Automation using n8n | 🚀 |
+| 📊 Data Science Projects | 🚀 |
+| ☁️ Cloud Deployment | 🚀 |
+
+---
+
+# 🍄 Mario Progress
+
+```
+World 1  ████████████████ 100%
+
+Python
+
+World 2  █████████████░░ 80%
+
+Django
+
+World 3  ██████████░░░░░ 65%
+
+Machine Learning
+
+World 4  ███████░░░░░░░░ 45%
+
+Artificial Intelligence
+
+Final Castle
+
+████░░░░░░░░░░░░░░ 20%
+
+Dream Job
+```
+
+---
+
+# 🚀 Featured Projects
+
+## 🏥 Smart Queue Management System
+
+Hospital queue optimization using Django.
+
+---
+
+## 🚔 Crime Intelligence Dashboard
+
+Crime prediction & visualization dashboard.
+
+---
+
+## 🤖 AI Automation
+
+Building automation workflows with n8n.
+
+---
+
+## 📊 Data Science
+
+Machine Learning & AI Projects.
 
 ---
 
@@ -37,19 +156,23 @@
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170"
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight"/>
+
+<img height="170"
+
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
 
 </p>
 
 ---
 
-# 📊 Most Used Languages
+# 🔥 GitHub Streak
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight"/>
 
 </p>
 
@@ -59,60 +182,103 @@
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&margin-w=10"/>
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=gruvbox&column=4&margin-w=15&margin-h=15"/>
 
 </p>
 
 ---
 
-# 📈 Contribution Graph
+# 📊 Contribution Graph
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night"/>
 
 </p>
 
 ---
 
-# 🚀 Featured Projects
-
-⭐ AI Hospital Flow Management System
-
-⭐ AI Bug Fixer
-
-⭐ Crop Disease Detection
-
-⭐ Machine Learning Projects
-
-⭐ Data Science Portfolio
-
----
-
-# 🌐 Connect with Me
+# 🐍 Contribution Snake
 
 <p align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg"/>
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</p>
+
+---
+
+# 🎮 Skill Levels
+
+| Skill | Level |
+|--------|------|
+| Python | ⭐⭐⭐⭐⭐ |
+| C++ | ⭐⭐⭐⭐ |
+| Java | ⭐⭐⭐ |
+| Django | ⭐⭐⭐⭐ |
+| Flask | ⭐⭐⭐⭐ |
+| Machine Learning | ⭐⭐⭐ |
+| Data Science | ⭐⭐⭐ |
+| SQL | ⭐⭐⭐⭐ |
+
+---
+
+# 🏆 Achievements
+
+✅ Python Projects
+
+✅ Django Projects
+
+✅ Flask Projects
+
+✅ AI Projects
+
+✅ Hackathons
+
+🚀 Open Source Contributor
+
+---
+
+# 🌎 Connect With Me
+
+<p align="center">
+
+<a href="https://linkedin.com/in/YOUR_LINK">
+
+<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+
 </a>
 
 <a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
+
+<img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"/>
+
+</a>
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+
+<img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"/>
+
 </a>
 
 </p>
+
+---
+
+# 🎵 Favorite Quote
+
+> "Code. Learn. Build. Repeat."
+
+---
+
+# ⭐ If you like my work...
+
+Give my repositories a ⭐
 
 ---
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:3A0CA3,100:00C9FF"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient&section=footer"/>
 
 </div>
