@@ -1,284 +1,169 @@
 <div align="center">
 
-<img src="images/banner.png" width="100%" />
+# 👋 Hey, I'm Akshay Sachan
 
-# 🍄 Hey There! I'm Akshay Sachan 👋
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;Aspiring+Software+Engineer;Machine+Learning+Enthusiast;C%2B%2B+%7C+Python+%7C+SQL;Building+%26+Learning+Every+Day" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&center=true&vCenter=true&width=900&lines=Welcome+to+My+GitHub!;Computer+Science+Student;Python+Developer;Django+%7C+Flask+Developer;AI+%26+Data+Science+Learner;Always+Building+Something+Cool"/>
+<br>
 
-<p>
+<a href="https://linkedin.com/in/akshay-sachan-7b46a725b">
+<img src="https://img.shields.io/badge/LinkedIn-Akshay%20Sachan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=blue"/>
+<a href="mailto:akshaysachan2020@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge"/>
+<a href="https://github.com/Akshay-2005-green">
+<img src="https://img.shields.io/badge/GitHub-Akshay--2005--green-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?style=for-the-badge"/>
+<br><br>
 
-</p>
+<img src="https://komarev.com/ghpvc/?username=Akshay-2005-green&label=Profile%20Views&color=36BCF7&style=flat" />
 
 </div>
-
----
-
-# 🎮 Player Profile
-
-```yaml
-Name: Akshay Sachan
-
-Role: Computer Science Student
-
-Location: India
-
-Current Level: B.Tech
-
-XP:
-    ████████████░░░░ 75%
-
-Current Mission:
-    Become an Data Scientist & Web Developer
-
-Favorite Language:
-    Python 🐍
-
-Power:
-    Never Stop Learning 🚀
-```
-
----
-
-# 🍄 About Me
-
-```text
-🎓 Computer Science Student
-
-💻 Love building Full Stack Applications
-
-🤖 Learning Artificial Intelligence
-
-📊 Exploring Data Science
-
-☁️ Learning Cloud Deployment
-
-🚀 Open Source Enthusiast
-```
-
----
-
-# ⚡ Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,javascript,html,css"/>
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=django,flask,nodejs,react"/>
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode"/>
-
-</p>
-
----
-
-# 🏆 Current Quests
-
-| Quest | Status |
-|--------|--------|
-| 🏥 Smart Queue Management | ✅ |
-| 🚔 Crime Intelligence Dashboard | ✅ |
-| 🤖 AI Automation using n8n | 🚀 |
-| 📊 Data Science Projects | 🚀 |
-| ☁️ Cloud Deployment | 🚀 |
-
----
-
-# 🍄 Mario Progress
-
-```
-World 1  ████████████████ 100%
-
-Python
-
-World 2  █████████████░░ 80%
-
-Django
-
-World 3  ██████████░░░░░ 65%
-
-Machine Learning
-
-World 4  ███████░░░░░░░░ 45%
-
-Artificial Intelligence
-
-Final Castle
-
-████░░░░░░░░░░░░░░ 20%
-
-Dream Job
-```
-
----
-
-# 🚀 Featured Projects
-
-## 🏥 Smart Queue Management System
-
-Hospital queue optimization using Django.
-
----
-
-## 🚔 Crime Intelligence Dashboard
-
-Crime prediction & visualization dashboard.
-
----
-
-## 🤖 AI Automation
-
-Building automation workflows with n8n.
-
----
-
-## 📊 Data Science
-
-Machine Learning & AI Projects.
-
----
-
-# 📈 GitHub Stats
-
-<p align="center">
-
-<img height="170"
-
-src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="170"
-
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=gruvbox&column=4&margin-w=15&margin-h=15"/>
-
-</p>
-
----
-
-# 📊 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg"/>
-
-</p>
-
----
-
-# 🎮 Skill Levels
-
-| Skill | Level |
-|--------|------|
-| Python | ⭐⭐⭐⭐⭐ |
-| C++ | ⭐⭐⭐⭐ |
-| Java | ⭐⭐⭐ |
-| Django | ⭐⭐⭐⭐ |
-| Flask | ⭐⭐⭐⭐ |
-| Machine Learning | ⭐⭐⭐ |
-| Data Science | ⭐⭐⭐ |
-| SQL | ⭐⭐⭐⭐ |
-
----
-
-# 🏆 Achievements
-
-✅ Python Projects
-
-✅ Django Projects
-
-✅ Flask Projects
-
-✅ AI Projects
-
-✅ Hackathons
-
-🚀 Open Source Contributor
-
----
-
-# 🌎 Connect With Me
-
-<p align="center">
-
-<a href="https://linkedin.com/in/YOUR_LINK">
-
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
-
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-
-<img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"/>
-
-</a>
-
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-
-<img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"/>
-
-</a>
-
-</p>
-
----
-
-# 🎵 Favorite Quote
-
-> "Code. Learn. Build. Repeat."
-
----
-
-# ⭐ If you like my work...
-
-Give my repositories a ⭐
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient&section=footer"/>
+## 🧑‍💻 About Me
 
 </div>
+
+I'm an **enthusiastic Computer Science student** who loves learning, experimenting, and discovering something new every day. 🚀
+
+I don't want to limit myself to just one field. I'm curious about **technology, programming, data science, cybersecurity, AI, and pretty much anything that helps me understand how things work**.
+
+Right now, I'm exploring different areas of Computer Science and building projects along the way. My current interests are **Data Science and Cybersecurity**, and I'm excited to see where this journey takes me.
+
+For me, college isn't only about academics and coding. I also enjoy **adventures, travelling, exploring new places, meeting new people, and making memories**. 🌍🏔️✈️
+
+I'm still figuring out exactly where I want to specialize — and honestly, I'm enjoying the process of discovering it.
+
+> 🌱 **Stay curious. Keep learning. Build things. Explore the world.**
+
+
+> 💡 **Build → Learn → Break → Improve → Repeat**
+
+---
+
+<div align="center">
+
+## ⚡ What I Like Working With
+
+<table>
+<tr>
+
+<td align="center" width="200">
+
+### 💻 Software
+
+C++  
+Python  
+SQL  
+DSA  
+OOP
+
+</td>
+
+<td align="center" width="200">
+
+### 🤖 AI & Data
+
+Machine Learning  
+Data Analysis  
+NumPy  
+Pandas  
+Scikit-learn
+
+</td>
+
+<td align="center" width="200">
+
+### 🌐 Development
+
+Django  
+Flask  
+JavaScript  
+HTML  
+CSS
+
+</td>
+
+</tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🛠️ Tech Stack
+
+### 👨‍💻 Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,c,python,mysql&perline=8" />
+
+### 📊 Data Science & Machine Learning
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+
+### 🌐 Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,django,flask&perline=8" />
+
+### 🔧 Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode&perline=8" />
+
+</div>
+
+---
+
+<div align="center">
+
+## 🏆 Hackathon Journey
+
+<img src="https://img.shields.io/badge/KSP%20Datathon-Participant-36BCF7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Bhartiya%20Antriksh%20Hackathon-Participant-6A5ACD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Adobe%20Hackathon-Participant-FF0000?style=for-the-badge"/>
+
+<br><br>
+
+Hackathons have given me opportunities to work under constraints,
+collaborate with teams, explore new technologies, and turn ideas into working solutions.
+
+</div>
+
+---
+
+<div align="center">
+
+## 📚 Currently Learning
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&center=true&vCenter=true&width=650&lines=Data+Structures+%26+Algorithms;C%2B%2B+Problem+Solving;Python+for+Data+Science;SQL;Machine+Learning;Linear+Regression;Software+Development" />
+
+</div>
+
+<br>
+
+```text
+C++
+ ↓
+Data Structures & Algorithms
+ ↓
+Problem Solving
+ ↓
+Python & SQL
+ ↓
+Data Analysis
+ ↓
+Machine Learning
+ ↓
+Software Development
